@@ -87,3 +87,16 @@ rest的入门可以参考 `A ReStructuredText Primer`_ 。
     .. image:: _images/picture.jpg
 
 其他略常用的也就是表格、链接、块引用几个，尽管文档看起来稍大，但用起来其实很简单。
+
+快速入门
+----------
+
+建立2个git版本库，分别叫做gsnote和builtnote。将两者clone到同一个目录下，比如gitwc，然后得到了 ``gitwc/gsnote/`` 和 ``gitwc/builtnote`` 两个工作目录。
+
+将本项目的两个脚本放在 ``gitwc/gsnote/gsnote.py`` 和 ``gitwc/builtnote/builtnote.py`` 。
+
+进入 ``gitwc/gsnote/`` 目录里开始用rest编写笔记，注意扩展名为 ".rst" 。
+
+进入 ``gitwc/builtnote/`` 目录构建笔记，执行 ``./builtnote.py`` 。
+
+用浏览器打开 ``gitwc/builtnote/index.html`` ，浏览自己的笔记。
